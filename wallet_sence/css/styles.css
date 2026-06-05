@@ -1,0 +1,8 @@
+body {
+    padding: 20px;
+}
+
+.container {
+    max-width: 500px; /*400px cambiar valor despues*/
+    margin: 0 auto;
+}
